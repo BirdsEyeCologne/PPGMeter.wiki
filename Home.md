@@ -1,5 +1,5 @@
 ## PPGMeter, a Powered Paragliding open source flight instrument!
 
-* Features
+* [Features](Features)
 * Demos
 * Documentation
