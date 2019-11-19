@@ -1,2 +1,3 @@
-* A
-* B
+* Save Start
+* Sensors
+* Sensor data logging
